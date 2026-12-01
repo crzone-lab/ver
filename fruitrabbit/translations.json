@@ -1312,5 +1312,83 @@
     "ja": "送信",
     "zh": "发送",
     "vi": "Gửi"
+  },
+  "게임": {
+    "en": "Games",
+    "ja": "ゲーム",
+    "zh": "游戏",
+    "vi": "Trò chơi"
+  },
+  "손안에서 만나는,": {
+    "en": "Right in your hands,",
+    "ja": "手のひらの中で出会う、",
+    "zh": "掌心相遇的，",
+    "vi": "Ngay trong tầm tay,"
+  },
+  "과일토끼의 게임.": {
+    "en": "Fruit Rabbit games.",
+    "ja": "フルーツラビットのゲーム。",
+    "zh": "水果兔的游戏。",
+    "vi": "Trò chơi của Fruit Rabbit."
+  },
+  "구글 플레이와 앱스토어에서": {
+    "en": "On Google Play and the App Store",
+    "ja": "Google PlayとApp Storeで",
+    "zh": "在Google Play和App Store",
+    "vi": "Trên Google Play và App Store"
+  },
+  "과일토끼 게임을 바로 만나보세요.": {
+    "en": "meet the Fruit Rabbit games right away.",
+    "ja": "フルーツラビットのゲームを今すぐどうぞ。",
+    "zh": "即可体验水果兔的游戏。",
+    "vi": "chơi ngay game của Fruit Rabbit."
+  },
+  "구슬을 돌려 같은 색을 맞추는 3D 스피어 퍼즐": {
+    "en": "A 3D sphere puzzle: spin the orb and match the colors",
+    "ja": "玉を回して同じ色をそろえる3Dスフィアパズル",
+    "zh": "旋转圆球、拼出同色的3D球面拼图",
+    "vi": "Câu đố cầu 3D: xoay quả cầu để ghép cùng màu"
+  },
+  "콕콕 눌러 터뜨리는 스트레스 해소": {
+    "en": "Tap, pop and let the stress go",
+    "ja": "ぷちぷち押してストレス発散",
+    "zh": "点点戳戳，释放压力",
+    "vi": "Chạm và bấm để xả stress"
+  },
+  "약속과 알람을 챙겨 주는 과일토끼 다이어리": {
+    "en": "A Fruit Rabbit diary for your plans and alarms",
+    "ja": "予定とアラームをまとめるフルーツラビットのダイアリー",
+    "zh": "记录约会和闹钟的水果兔日记",
+    "vi": "Nhật ký Fruit Rabbit cho lịch hẹn và báo thức"
+  },
+  "실린더를 돌려 세 개를 맞추는 퍼즐 액션": {
+    "en": "A puzzle action game: spin the cylinder and match three",
+    "ja": "シリンダーを回して3つそろえるパズルアクション",
+    "zh": "旋转圆柱、拼成三个的益智动作游戏",
+    "vi": "Game giải đố hành động: xoay trụ để ghép ba ô"
+  },
+  "과일토끼로 꾸미는 나만의 키캡": {
+    "en": "Design your own keycaps with Fruit Rabbit",
+    "ja": "フルーツラビットで自分だけのキーキャップづくり",
+    "zh": "用水果兔装点专属键帽",
+    "vi": "Tự trang trí keycap với Fruit Rabbit"
+  },
+  "말랑말랑 눌러 보는 힐링 터치": {
+    "en": "A soft, squishy touch to relax",
+    "ja": "ふわふわ触って癒やされるヒーリングタッチ",
+    "zh": "软软按下，治愈指尖",
+    "vi": "Chạm mềm mại để thư giãn"
+  },
+  "Google Play 전체 게임 보기 ↗": {
+    "en": "All games on Google Play ↗",
+    "ja": "Google Playの全ゲームを見る ↗",
+    "zh": "查看Google Play全部游戏 ↗",
+    "vi": "Xem tất cả game trên Google Play ↗"
+  },
+  "App Store 전체 게임 보기 ↗": {
+    "en": "All games on the App Store ↗",
+    "ja": "App Storeの全ゲームを見る ↗",
+    "zh": "查看App Store全部游戏 ↗",
+    "vi": "Xem tất cả game trên App Store ↗"
   }
 }
