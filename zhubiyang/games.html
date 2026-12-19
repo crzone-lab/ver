@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>게임 | ZHUBIYANG</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Pretendard',-apple-system,'Apple SD Gothic Neo',sans-serif;background:#fff8f3;color:#5b3a3a;letter-spacing:normal;line-height:1.6}
+header{position:sticky;top:0;background:rgba(255,250,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid #f7dbe1;z-index:10}
+.nav{max-width:960px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:normal;color:#5b3a3a;text-decoration:none}
+.menu{display:flex;gap:18px;flex-wrap:wrap}
+.menu a{color:#8a5a5a;text-decoration:none;font-size:15px}
+.menu a:hover,.menu a.active{color:#e06a8a;font-weight:700}
+main{max-width:960px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:34px;margin-bottom:8px}
+.sub{color:#8a5a5a;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.card{background:#fff0f3;border:1px solid #f7cdd6;border-radius:24px;padding:28px;box-shadow:0 8px 24px rgba(224,106,138,.10)}
+.icon{width:72px;height:72px;border-radius:20px;background:#fbdde3;display:flex;align-items:center;justify-content:center;font-size:38px;margin-bottom:18px}
+.card h2{font-size:22px;margin-bottom:10px}
+.card p{color:#7a5252;margin-bottom:22px}
+.buttons{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px}
+.btn-store{background:#e06a8a;color:#fff}
+.btn-store:hover{background:#cf5478}
+.btn-play{background:#fff;color:#c24d70;border:1px solid #f0a9bc}
+.btn-play:hover{background:#fbdde3}
+.back{display:inline-block;margin-top:36px;color:#c24d70;text-decoration:none;font-weight:700}
+footer{text-align:center;padding:32px 20px;color:#a87b7b;font-size:14px;border-top:1px solid #f7dbe1;background:#fffaf0}
+</style>
+</head>
+<body>
+<header>
+<nav class="nav">
+<a class="logo" href="index.html">ZHUBIYANG</a>
+<div class="menu">
+<a href="story.html">캐릭터</a>
+<a href="poses.html">응용동작</a>
+<a href="comics.html">네컷만화</a>
+<a class="active" href="games.html">게임</a>
+</div>
+</nav>
+</header>
+<main>
+<h1>게임</h1>
+<p class="sub">쥬비양과 함께 즐기는 게임이에요.</p>
+<div class="grid">
+<article class="card">
+<div class="icon" aria-hidden="true">🍎</div>
+<h2>Zhubiyang Stack Game</h2>
+<p>귀여운 쥬비양 캐릭터와 함께하는 과일 쌓기 게임 &amp; 나만의 실시간 포토존 스티커 꾸미기!</p>
+<div class="buttons">
+<a class="btn btn-store" href="https://apps.apple.com/kr/app/zhubiyang-stack-game/id6806732054" target="_blank" rel="noopener">App Store에서 다운로드</a>
+<a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.fruitrabbit.zhubiyang" target="_blank" rel="noopener">Google Play에서 다운로드</a>
+</div>
+</article>
+</div>
+<a class="back" href="index.html">← 쥬비양 홈으로 돌아가기</a>
+</main>
+<footer>© ZHUBIYANG</footer>
+</body>
+</html>
