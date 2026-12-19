@@ -4,53 +4,51 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>게임 · 과일토끼 FRUIT RABBIT</title>
+<meta name="description" content="과일토끼 게임 모음 — Google Play와 App Store에서 만나 보세요.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
-:root{--pink:#ff6f91;--pink-dark:#e14b73;--cream:#fff7f9;--ink:#4a2b36;--muted:#9b6b7a}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Pretendard,"Noto Sans KR",system-ui,sans-serif;background:var(--cream);color:var(--ink);letter-spacing:normal;line-height:1.6}
-header{background:linear-gradient(160deg,#ffb3c6,#ff8fab 55%,#ff6f91);color:#fff;text-align:center;padding:3.2rem 1.2rem 2.6rem;border-bottom-left-radius:36px;border-bottom-right-radius:36px}
-header .emoji{font-size:2.6rem}
-header h1{font-family:Pretendard,"Noto Sans KR",system-ui,sans-serif;font-size:clamp(2rem,6vw,3rem);margin:.4rem 0 .3rem;letter-spacing:normal;line-height:1.3}
-header p{opacity:.95;line-height:1.6}
-nav{max-width:960px;margin:1.2rem auto 0;padding:0 1rem;display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center}
-nav a{text-decoration:none;color:var(--pink-dark);background:#fff;border:2px solid #ffd3de;padding:.45rem 1.1rem;border-radius:999px;font-weight:700}
-nav a.active,nav a:hover{background:var(--pink);color:#fff;border-color:var(--pink)}
-main{max-width:960px;margin:0 auto;padding:2rem 1rem 3.5rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.1rem}
-.card{background:#fff;border-radius:22px;padding:1.5rem 1.4rem;box-shadow:0 6px 20px rgba(225,75,115,.10);border:1px solid #ffe3ea;display:flex;flex-direction:column;gap:.55rem}
-.card:nth-child(3n+1){background:#fff0f4}.card:nth-child(3n+2){background:#fff8ec}.card:nth-child(3n){background:#eefaf1}
-.tag{align-self:flex-start;background:#fff;border:1.5px solid #ffd3de;color:var(--pink-dark);font-size:.72rem;font-weight:800;letter-spacing:.08em;padding:.22rem .7rem;border-radius:999px}
-.card h2{font-family:Pretendard,"Noto Sans KR",system-ui,sans-serif;font-size:1.25rem;letter-spacing:normal;line-height:1.4}
-.card p{color:var(--muted);line-height:1.6;letter-spacing:normal;flex:1}
-.buttons{display:flex;gap:.5rem;flex-wrap:wrap}
-.btn{font-family:Pretendard,"Noto Sans KR",system-ui,sans-serif;text-decoration:none;background:var(--pink);color:#fff;padding:.55rem 1.1rem;border-radius:999px;font-weight:700;font-size:.92rem;line-height:1.5;letter-spacing:normal}
-.btn:hover{background:var(--pink-dark)}
-.btn.store-apple{background:#333}
-.btn.store-apple:hover{background:#000}
-footer{text-align:center;color:var(--muted);padding:2rem 1rem 3rem;font-size:.9rem;line-height:1.6}
-footer a{color:var(--pink-dark)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Pretendard,"Noto Sans KR",system-ui,sans-serif;background:#fff7e8;color:#2b1d12;letter-spacing:normal;line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:14px 20px;background:rgba(255,247,232,.92);backdrop-filter:blur(8px);border-bottom:2px solid #2b1d12}
+.logo{font-family:Pretendard,"Noto Sans KR",system-ui,sans-serif;font-size:22px;font-weight:800;letter-spacing:normal;line-height:1.3}
+.logo small{display:block;font-family:Pretendard,"Noto Sans KR",system-ui,sans-serif;font-size:11px;font-weight:700;color:#8a6a4a;letter-spacing:normal}
+nav{display:flex;gap:14px;font-weight:700;font-size:15px}
+nav a:hover{color:#e2543e}
+main{max-width:1080px;margin:0 auto;padding:48px 20px 72px}
+.eyebrow{font-weight:900;letter-spacing:.14em;color:#e2543e;font-size:13px}
+h1{font-family:Pretendard,"Noto Sans KR",system-ui,sans-serif;font-size:clamp(38px,7vw,64px);font-weight:800;letter-spacing:normal;line-height:1.25;margin:10px 0 12px}
+.lead{color:#6b4f35;font-size:17px;line-height:1.7;letter-spacing:normal;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;margin-top:36px}
+.card{background:#fff;border:2px solid #2b1d12;border-radius:22px;padding:26px 22px;box-shadow:5px 5px 0 #2b1d12;display:flex;flex-direction:column;gap:10px}
+.tag{align-self:flex-start;font-size:12px;font-weight:900;letter-spacing:.12em;padding:5px 12px;border-radius:99px;border:2px solid #2b1d12}
+.card:nth-child(1) .tag{background:#ffd9d2}.card:nth-child(2) .tag{background:#ffe9a8}.card:nth-child(3) .tag{background:#d6efc8}.card:nth-child(4) .tag{background:#cde7ff}.card:nth-child(5) .tag{background:#e6d9ff}.card:nth-child(6) .tag{background:#ffd6ec}.card:nth-child(7) .tag{background:#ffd9d2}.card:nth-child(8) .tag{background:#ffe9a8}
+.card h2{font-family:Pretendard,"Noto Sans KR",system-ui,sans-serif;font-size:23px;font-weight:800;letter-spacing:normal;line-height:1.4}
+.card p{color:#6b4f35;line-height:1.65;letter-spacing:normal;flex:1}
+.buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.btn{font-family:Pretendard,"Noto Sans KR",system-ui,sans-serif;display:inline-flex;align-items:center;gap:7px;font-weight:800;font-size:14px;letter-spacing:normal;line-height:1.5;padding:11px 18px;border-radius:99px;border:2px solid #2b1d12;background:#2b1d12;color:#fff7e8;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.store-apple{background:#fff;color:#2b1d12}
+footer{border-top:2px solid #2b1d12;padding:26px 20px;text-align:center;color:#8a6a4a;font-size:14px;line-height:1.6}
+footer a{font-weight:900;color:#2b1d12}
 </style>
 </head>
 <body>
 <header>
-<div class="emoji">🍓🐰🍊</div>
-<h1>과일토끼 게임</h1>
-<p>과일토끼와 함께 노는 귀여운 게임들을 소개해요.</p>
+<a class="logo" href="index.html">FRUIT RABBIT<small>과일토끼</small></a>
+<nav><a href="index.html">홈</a><a href="comics.html">네컷만화</a><a href="games.html">게임</a></nav>
 </header>
-<nav>
-<a href="index.html">과일토끼</a>
-<a class="active" href="games.html">🎮 게임</a>
-<a href="stickers.html">스티커</a>
-<a href="goods.html">굿즈</a>
-<a href="videos.html">영상</a>
-</nav>
 <main>
+<p class="eyebrow">GAMES &amp; APPS</p>
+<h1>과일토끼 게임</h1>
+<p class="lead">귀여운 친구들이 함께하는 게임과 앱을 모았어요. Google Play와 App Store에서 만나 보세요.</p>
 <div class="grid">
 <article class="card">
-<span class="tag">PUZZLE</span>
+<span class="tag">3D PUZZLE</span>
 <h2>Fruit Rabbit Orb Puzzle</h2>
-<p>같은 색 구슬을 모아 터뜨리는 퍼즐</p>
+<p>구슬을 굴려 같은 색을 맞추는 3D 스피어 퍼즐</p>
 <div class="buttons">
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.fruitrabbit.orb" target="_blank" rel="noopener">▶ Google Play</a>
 <a class="btn store-apple" href="https://apps.apple.com/kr/app/id6791042811" target="_blank" rel="noopener"> App Store</a>
