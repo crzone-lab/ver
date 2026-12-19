@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>과일토끼 4컷만화</title><meta name="description" content="오늘도 상큼한 과일토끼의 하루">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#fff7f8;color:#4a2b32}
+header{padding:56px 20px 28px;text-align:center;background:linear-gradient(180deg,#ffe3ea,#fff7f8)}
+header a{color:#e05275;text-decoration:none;font-weight:700}h1{font-size:clamp(32px,6vw,56px);margin:14px 0 8px}header p{color:#8a5a64;margin:0}
+.filters{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:18px}
+.filter{border:1px solid #e05275;background:#fff;color:#e05275;border-radius:999px;padding:8px 18px;cursor:pointer;font-weight:700}
+.filter.active{background:#e05275;color:#fff}
+.grid{max-width:1180px;margin:0 auto;padding:10px 20px 70px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px}
+.card{background:#fff;border-radius:20px;padding:12px;box-shadow:0 8px 28px rgba(180,90,110,.13)}
+.thumb{border:0;padding:0;background:none;cursor:zoom-in;width:100%}.thumb img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;display:block}
+.meta{display:flex;justify-content:space-between;color:#a06a75;font-size:13px;margin:12px 2px 4px}.lang{color:#e05275;font-weight:700}
+.card h2{font-size:17px;margin:2px 2px 6px}
+.modal{position:fixed;inset:0;background:rgba(40,15,22,.88);display:none;align-items:center;justify-content:center;padding:20px;z-index:10}
+.modal.open{display:flex}.modal img{max-width:min(94vw,900px);max-height:94vh;border-radius:16px}
+.modal button{position:absolute;top:18px;right:22px;font-size:34px;background:none;border:0;color:#fff;cursor:pointer}
+footer{text-align:center;padding:28px;color:#a06a75}
+</style></head><body>
+<header><a href="index.html">← 홈으로</a><h1>과일토끼 4컷만화</h1><p>오늘도 상큼한 과일토끼의 하루</p></header>
+<nav class="filters"><button class="filter active" data-filter="all">전체</button><button class="filter" data-filter="ko">한국어</button><button class="filter" data-filter="zh">中文</button><button class="filter" data-filter="ja">日本語</button></nav>
+<main class="grid"><article class="card" data-lang="zh"><button class="thumb" data-full="assets/comics/FruitRabbit_20261205_zh.webp" aria-label="간식 미로 크게 보기"><img src="assets/comics/FruitRabbit_20261205_zh.webp" alt="간식 미로" loading="lazy"></button><div class="meta"><span>2026-12-05</span><span class="lang">中文</span></div><h2>간식 미로</h2></article>
+<article class="card" data-lang="ko"><button class="thumb" data-full="assets/comics/FruitRabbit_20261205_ko.webp" aria-label="간식 미로 크게 보기"><img src="assets/comics/FruitRabbit_20261205_ko.webp" alt="간식 미로" loading="lazy"></button><div class="meta"><span>2026-12-05</span><span class="lang">한국어</span></div><h2>간식 미로</h2></article>
+<article class="card" data-lang="ja"><button class="thumb" data-full="assets/comics/FruitRabbit_20261205_ja.webp" aria-label="箱の中のプレゼント 크게 보기"><img src="assets/comics/FruitRabbit_20261205_ja.webp" alt="箱の中のプレゼント" loading="lazy"></button><div class="meta"><span>2026-12-05</span><span class="lang">日本語</span></div><h2>箱の中のプレゼント</h2></article>
+<article class="card" data-lang="zh"><button class="thumb" data-full="assets/comics/FruitRabbit_20261204_zh.webp" aria-label="시럽 한 방울 크게 보기"><img src="assets/comics/FruitRabbit_20261204_zh.webp" alt="시럽 한 방울" loading="lazy"></button><div class="meta"><span>2026-12-04</span><span class="lang">中文</span></div><h2>시럽 한 방울</h2></article>
+<article class="card" data-lang="ko"><button class="thumb" data-full="assets/comics/FruitRabbit_20261204_ko.webp" aria-label="시럽 한 방울 크게 보기"><img src="assets/comics/FruitRabbit_20261204_ko.webp" alt="시럽 한 방울" loading="lazy"></button><div class="meta"><span>2026-12-04</span><span class="lang">한국어</span></div><h2>시럽 한 방울</h2></article>
+<article class="card" data-lang="ja"><button class="thumb" data-full="assets/comics/FruitRabbit_20261204_ja.webp" aria-label="가방 속 선객 크게 보기"><img src="assets/comics/FruitRabbit_20261204_ja.webp" alt="가방 속 선객" loading="lazy"></button><div class="meta"><span>2026-12-04</span><span class="lang">日本語</span></div><h2>가방 속 선객</h2></article>
+<article class="card" data-lang="zh"><button class="thumb" data-full="assets/comics/FruitRabbit_20261203_zh.webp" aria-label="컵케이크 시소 작전 크게 보기"><img src="assets/comics/FruitRabbit_20261203_zh.webp" alt="컵케이크 시소 작전" loading="lazy"></button><div class="meta"><span>2026-12-03</span><span class="lang">中文</span></div><h2>컵케이크 시소 작전</h2></article>
+<article class="card" data-lang="ko"><button class="thumb" data-full="assets/comics/FruitRabbit_20261203_ko.webp" aria-label="컵케이크 시소 작전 크게 보기"><img src="assets/comics/FruitRabbit_20261203_ko.webp" alt="컵케이크 시소 작전" loading="lazy"></button><div class="meta"><span>2026-12-03</span><span class="lang">한국어</span></div><h2>컵케이크 시소 작전</h2></article>
+<article class="card" data-lang="ja"><button class="thumb" data-full="assets/comics/FruitRabbit_20261203_ja.webp" aria-label="初雪のシャッターチャンス 크게 보기"><img src="assets/comics/FruitRabbit_20261203_ja.webp" alt="初雪のシャッターチャンス" loading="lazy"></button><div class="meta"><span>2026-12-03</span><span class="lang">日本語</span></div><h2>初雪のシャッターチャンス</h2></article>
+<article class="card" data-lang="zh"><button class="thumb" data-full="assets/comics/FruitRabbit_20261202_zh.webp" aria-label="도넛 구멍 다이어트 크게 보기"><img src="assets/comics/FruitRabbit_20261202_zh.webp" alt="도넛 구멍 다이어트" loading="lazy"></button><div class="meta"><span>2026-12-02</span><span class="lang">中文</span></div><h2>도넛 구멍 다이어트</h2></article>
+<article class="card" data-lang="ko"><button class="thumb" data-full="assets/comics/FruitRabbit_20261202_ko.webp" aria-label="도넛 구멍 다이어트 크게 보기"><img src="assets/comics/FruitRabbit_20261202_ko.webp" alt="도넛 구멍 다이어트" loading="lazy"></button><div class="meta"><span>2026-12-02</span><span class="lang">한국어</span></div><h2>도넛 구멍 다이어트</h2></article>
+<article class="card" data-lang="ja"><button class="thumb" data-full="assets/comics/FruitRabbit_20261202_ja.webp" aria-label="짝짝이 양말 크게 보기"><img src="assets/comics/FruitRabbit_20261202_ja.webp" alt="짝짝이 양말" loading="lazy"></button><div class="meta"><span>2026-12-02</span><span class="lang">日本語</span></div><h2>짝짝이 양말</h2></article>
+<article class="card" data-lang="zh"><button class="thumb" data-full="assets/comics/FruitRabbit_20261201_zh.webp" aria-label="간식 봉인 크게 보기"><img src="assets/comics/FruitRabbit_20261201_zh.webp" alt="간식 봉인" loading="lazy"></button><div class="meta"><span>2026-12-01</span><span class="lang">中文</span></div><h2>간식 봉인</h2></article>
+<article class="card" data-lang="ko"><button class="thumb" data-full="assets/comics/FruitRabbit_20261201_ko.webp" aria-label="간식 봉인 크게 보기"><img src="assets/comics/FruitRabbit_20261201_ko.webp" alt="간식 봉인" loading="lazy"></button><div class="meta"><span>2026-12-01</span><span class="lang">한국어</span></div><h2>간식 봉인</h2></article>
+<article class="card" data-lang="ja"><button class="thumb" data-full="assets/comics/FruitRabbit_20261201_ja.webp" aria-label="간식 봉인 크게 보기"><img src="assets/comics/FruitRabbit_20261201_ja.webp" alt="간식 봉인" loading="lazy"></button><div class="meta"><span>2026-12-01</span><span class="lang">日本語</span></div><h2>간식 봉인</h2></article>
+<article class="card" data-lang="zh"><button class="thumb" data-full="assets/comics/FruitRabbit_20261130_zh.webp" aria-label="작은 그릇 다이어트 크게 보기"><img src="assets/comics/FruitRabbit_20261130_zh.webp" alt="작은 그릇 다이어트" loading="lazy"></button><div class="meta"><span>2026-11-30</span><span class="lang">中文</span></div><h2>작은 그릇 다이어트</h2></article>
+<article class="card" data-lang="ko"><button class="thumb" data-full="assets/comics/FruitRabbit_20261130_ko.webp" aria-label="작은 그릇 다이어트 크게 보기"><img src="assets/comics/FruitRabbit_20261130_ko.webp" alt="작은 그릇 다이어트" loading="lazy"></button><div class="meta"><span>2026-11-30</span><span class="lang">한국어</span></div><h2>작은 그릇 다이어트</h2></article>
+<article class="card" data-lang="ja"><button class="thumb" data-full="assets/comics/FruitRabbit_20261130_ja.webp" aria-label="리본 하나만 크게 보기"><img src="assets/comics/FruitRabbit_20261130_ja.webp" alt="리본 하나만" loading="lazy"></button><div class="meta"><span>2026-11-30</span><span class="lang">日本語</span></div><h2>리본 하나만</h2></article>
+<article class="card" data-lang="zh"><button class="thumb" data-full="assets/comics/FruitRabbit_20261120_zh.webp" aria-label="도넛 구멍 다이어트 크게 보기"><img src="assets/comics/FruitRabbit_20261120_zh.webp" alt="도넛 구멍 다이어트" loading="lazy"></button><div class="meta"><span>2026-11-20</span><span class="lang">中文</span></div><h2>도넛 구멍 다이어트</h2></article>
+<article class="card" data-lang="ko"><button class="thumb" data-full="assets/comics/FruitRabbit_20261120_ko.webp" aria-label="도넛 구멍 다이어트 크게 보기"><img src="assets/comics/FruitRabbit_20261120_ko.webp" alt="도넛 구멍 다이어트" loading="lazy"></button><div class="meta"><span>2026-11-20</span><span class="lang">한국어</span></div><h2>도넛 구멍 다이어트</h2></article>
+<article class="card" data-lang="zh"><button class="thumb" data-full="assets/comics/FruitRabbit_20261119_zh.webp" aria-label="너무 성실한 다이어트 도우미 크게 보기"><img src="assets/comics/FruitRabbit_20261119_zh.webp" alt="너무 성실한 다이어트 도우미" loading="lazy"></button><div class="meta"><span>2026-11-19</span><span class="lang">中文</span></div><h2>너무 성실한 다이어트 도우미</h2></article>
+<article class="card" data-lang="ko"><button class="thumb" data-full="assets/comics/FruitRabbit_20261119_ko.webp" aria-label="너무 성실한 다이어트 도우미 크게 보기"><img src="assets/comics/FruitRabbit_20261119_ko.webp" alt="너무 성실한 다이어트 도우미" loading="lazy"></button><div class="meta"><span>2026-11-19</span><span class="lang">한국어</span></div><h2>너무 성실한 다이어트 도우미</h2></article>
+<article class="card" data-lang="zh"><button class="thumb" data-full="assets/comics/FruitRabbit_20261118_zh.webp" aria-label="오늘의 간식 순간이동 크게 보기"><img src="assets/comics/FruitRabbit_20261118_zh.webp" alt="오늘의 간식 순간이동" loading="lazy"></button><div class="meta"><span>2026-11-18</span><span class="lang">中文</span></div><h2>오늘의 간식 순간이동</h2></article>
+<article class="card" data-lang="ko"><button class="thumb" data-full="assets/comics/FruitRabbit_20261118_ko.webp" aria-label="오늘의 간식 순간이동 크게 보기"><img src="assets/comics/FruitRabbit_20261118_ko.webp" alt="오늘의 간식 순간이동" loading="lazy"></button><div class="meta"><span>2026-11-18</span><span class="lang">한국어</span></div><h2>오늘의 간식 순간이동</h2></article>
+</main>
+<footer>© CRZONE</footer>
+<div class="modal" id="modal"><button aria-label="닫기">×</button><img alt="4컷만화 크게 보기"></div>
+<script>
+document.querySelectorAll('.filter').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');const f=b.dataset.filter;document.querySelectorAll('.card').forEach(c=>c.style.display=(f==='all'||c.dataset.lang===f)?'':'none');});
+const modal=document.getElementById('modal'),img=modal.querySelector('img');
+document.querySelectorAll('.thumb').forEach(b=>b.onclick=()=>{img.src=b.dataset.full;modal.classList.add('open');});
+modal.onclick=()=>modal.classList.remove('open');
+</script></body></html>
